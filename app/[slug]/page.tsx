@@ -9,6 +9,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-shell"
 import { WebApplicationJsonLd, FAQPageJsonLd } from "@/components/json-ld"
 import { CamelCaseGuide } from "@/components/camel-case-guide"
 import { KebabCaseGuide } from "@/components/kebab-case-guide"
+import { PascalCaseGuide } from "@/components/pascal-case-guide"
 import { SentenceCaseGuide } from "@/components/sentence-case-guide"
 import { SlugGeneratorGuide } from "@/components/slug-generator-guide"
 import { SnakeCaseGuide } from "@/components/snake-case-guide"
@@ -27,6 +28,7 @@ const MODE_GUIDES: Partial<Record<string, () => React.JSX.Element>> = {
     "kebab-case-converter": KebabCaseGuide,
     "snake-case-converter": SnakeCaseGuide,
     "camel-case-converter": CamelCaseGuide,
+    "pascal-case-converter": PascalCaseGuide,
 }
 export const dynamicParams = false
 

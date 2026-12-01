@@ -1,6 +1,7 @@
 import { CAMEL_FAQS } from "./camel-case-content";
 import { ConversionType } from "./converters";
 import { KEBAB_FAQS } from "./kebab-case-content";
+import { PASCAL_FAQS } from "./pascal-case-content";
 import { SENTENCE_CASE_FAQS } from "./sentence-case-content";
 import { SLUG_FAQS } from "./slug-generator-content";
 import { SNAKE_FAQS } from "./snake-case-content";
@@ -212,37 +213,22 @@ export const SEO_CONFIG: Record<string, SeoPageConfig> = {
     "pascal-case-converter": {
         slug: "pascal-case-converter",
         mode: "pascal",
-        title: "Pascal Case Converter - Free Online Tool",
-        description: "Convert text to PascalCase. Standard naming convention for classes in many programming languages.",
-        h1: "Pascal Case Converter",
+        title: "PascalCase Converter – Text to PascalCase",
+        description: "Convert text, camelCase or snake_case to PascalCase for class and type names, React components and multi-word hashtags.",
+        h1: "PascalCase Converter",
+        subtitle: "Turn text, camelCase or snake_case into PascalCase names for classes, types and React components.",
+        // The page body is rendered by <PascalCaseGuide />; this block stays accurate for any other consumer.
         content: {
-            intro: "The Pascal Case Converter transforms text into PascalCase (also known as UpperCamelCase). This is widely used for class names in languages like C#, Java, and TypeScript. Every word is capitalized and spaces are removed.",
+            intro: "The PascalCase converter joins words without spaces and starts every word with a capital, the first one too. It reads camelCase, snake_case and kebab-case as well as plain text: user profile card becomes UserProfileCard and HTTPServer becomes HttpServer.",
             features: [
-                "Capitalizes the first letter of every word.",
-                "Removes spaces and punctuation.",
-                "Standard for class names and types.",
+                "Splits camelCase, snake_case and kebab-case into words.",
+                "Treats an acronym as one word, as Google and Rust do: XML HTTP request becomes XmlHttpRequest.",
+                "Keeps a plural acronym whole and separates two numbers in a row, as in GetUrls and Version2_5.",
             ],
-            exampleInput: "api response data",
-            exampleOutput: "ApiResponseData",
+            exampleInput: "getHTTPResponseCode",
+            exampleOutput: "GetHttpResponseCode",
         },
-        faqs: [
-            {
-                question: "What is PascalCase used for?",
-                answer: "PascalCase is widely used for class names, component names, and type identifiers in many programming languages."
-            },
-            {
-                question: "Does PascalCase capitalize every word?",
-                answer: "Yes. Each word begins with an uppercase letter and separators are removed."
-            },
-            {
-                question: "Is PascalCase the same as UpperCamelCase?",
-                answer: "Yes. PascalCase and UpperCamelCase usually refer to the same naming style."
-            },
-            {
-                question: "Should file names also use PascalCase?",
-                answer: "That depends on your project conventions, but many teams align component files with PascalCase names."
-            }
-        ],
+        faqs: PASCAL_FAQS,
     },
     "snake-case-converter": {
         slug: "snake-case-converter",
