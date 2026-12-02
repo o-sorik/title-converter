@@ -567,20 +567,28 @@ function toSnakeCase(text: string): string {
 }
 
 /**
- * camelCase puts an underscore between two numbers in a row, so "version 2.5"
- * becomes `version2_5` and not `version25`, which reads as twenty-five.
- * Google Java Style lists `guava3346` as incorrect and gives `guava33_4_6`
- * (decision C1, camel brief 22.11.2026). Only this mode does it.
+ * camelCase and PascalCase put an underscore between two numbers in a row, so
+ * "version 2.5" becomes `version2_5` and not `version25`, which reads as
+ * twenty-five. Google Java Style lists `guava3346` as incorrect and gives
+ * `guava33_4_6` (decision C1, camel brief 22.11.2026; P1, pascal brief
+ * 26.11.2026). snake and kebab already keep the numbers apart.
  */
-function toCamelCase(text: string): string {
-    const words = tokenizeIdentifierWords(text);
+function joinCamelWords(words: string[], firstWord: (w: string) => string): string {
     return words
         .map((w, i) => {
-            const word = i === 0 ? w.toLowerCase() : capitalize(w);
+            const word = i === 0 ? firstWord(w) : capitalize(w);
             const betweenNumbers = i > 0 && /\p{N}$/u.test(words[i - 1]) && /^\p{N}/u.test(w);
             return betweenNumbers ? `_${word}` : word;
         })
         .join("");
+}
+
+function toCamelCase(text: string): string {
+    return joinCamelWords(tokenizeIdentifierWords(text), (w) => w.toLowerCase());
+}
+
+function toPascalCase(text: string): string {
+    return joinCamelWords(tokenizeIdentifierWords(text), capitalize);
 }
 
 function buildTitleTransforms(text: string, style: TitleCaseStyle): TitleWordTransform[] {
@@ -892,9 +900,7 @@ export function convert(text: string, type: ConversionType, options: ConvertOpti
         case "camel":
             return toCamelCase(text);
         case "pascal":
-            return tokenizeIdentifierWords(text)
-                .map((w) => capitalize(w))
-                .join("");
+            return toPascalCase(text);
         case "snake":
             return toSnakeCase(text);
         case "kebab":

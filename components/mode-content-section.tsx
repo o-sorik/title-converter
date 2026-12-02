@@ -107,7 +107,7 @@ const MODE_CONTENT: Record<ConversionType, ModeContent> = {
         ],
     },
     pascal: {
-        whenToUse: "Use PascalCase for class names, component names, and type identifiers.",
+        whenToUse: "Use PascalCase for class, interface and type names in C#, Java, TypeScript, Kotlin, Swift and Dart, for React components, and for multi-word hashtags.",
         useCases: [
             "React component naming conventions.",
             "C# and Java class/type names.",

@@ -136,16 +136,21 @@ test('camel case matches the Google style guide examples', () => {
     expect(convert('Turn on 2SV', 'camel')).toBe('turnOn2Sv')
 })
 
-// Decision C1 (camel brief, 22.11.2026): two numbers in a row get an underscore, camel only.
-test('camel case puts an underscore between two numbers in a row', () => {
+// Decision C1 (camel brief, 22.11.2026) and P1 (pascal brief, 26.11.2026): two numbers in a row get an underscore in camel and pascal.
+test('camel and pascal case put an underscore between two numbers in a row', () => {
     expect(convert('version 2.5', 'camel')).toBe('version2_5')
     expect(convert('Guava 33.4.6', 'camel')).toBe('guava33_4_6')
     expect(convert('rgb 255 0 0', 'camel')).toBe('rgb255_0_0')
     expect(convert('version 25', 'camel')).toBe('version25')
     expect(convert('404 page', 'camel')).toBe('404Page')
     expect(convert('2nd place', 'camel')).toBe('2ndPlace')
-    expect(convert('version 2.5', 'pascal')).toBe('Version25')
+    expect(convert('version 2.5', 'pascal')).toBe('Version2_5')
+    expect(convert('Guava 33.4.6', 'pascal')).toBe('Guava33_4_6')
+    expect(convert('rgb 255 0 0', 'pascal')).toBe('Rgb255_0_0')
+    expect(convert('version 25', 'pascal')).toBe('Version25')
+    expect(convert('404 page', 'pascal')).toBe('404Page')
     expect(convert('version 2.5', 'snake')).toBe('version_2_5')
+    expect(convert('version 2.5', 'kebab')).toBe('version-2-5')
 })
 
 // Decision C2 (camel brief, 22.11.2026): a plural acronym is one word in every identifier mode.
