@@ -13,6 +13,7 @@ import { PascalCaseGuide } from "@/components/pascal-case-guide"
 import { SentenceCaseGuide } from "@/components/sentence-case-guide"
 import { SlugGeneratorGuide } from "@/components/slug-generator-guide"
 import { SnakeCaseGuide } from "@/components/snake-case-guide"
+import { UpperCaseGuide } from "@/components/upper-case-guide"
 import type { Metadata } from "next"
 
 export const revalidate = 604800
@@ -29,6 +30,7 @@ const MODE_GUIDES: Partial<Record<string, () => React.JSX.Element>> = {
     "snake-case-converter": SnakeCaseGuide,
     "camel-case-converter": CamelCaseGuide,
     "pascal-case-converter": PascalCaseGuide,
+    "upper-case-converter": UpperCaseGuide,
 }
 export const dynamicParams = false
 
