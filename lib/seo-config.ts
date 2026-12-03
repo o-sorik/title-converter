@@ -5,6 +5,7 @@ import { PASCAL_FAQS } from "./pascal-case-content";
 import { SENTENCE_CASE_FAQS } from "./sentence-case-content";
 import { SLUG_FAQS } from "./slug-generator-content";
 import { SNAKE_FAQS } from "./snake-case-content";
+import { UPPER_FAQS } from "./upper-case-content";
 
 export interface SeoPageConfig {
     slug: string;
@@ -158,37 +159,22 @@ export const SEO_CONFIG: Record<string, SeoPageConfig> = {
     "upper-case-converter": {
         slug: "upper-case-converter",
         mode: "upper",
-        title: "Upper Case Converter - Free Online Tool",
-        description: "Convert all text to UPPER CASE. Capitalizes every single letter instantly.",
-        h1: "Upper Case Converter",
+        title: "Uppercase Converter – Text to ALL CAPS",
+        description: "Convert text to uppercase (ALL CAPS) in one click, and see which letters change more than the case: German ß, Turkish i and Greek accents.",
+        h1: "Uppercase Converter",
+        subtitle: "Turn any text into ALL CAPS – and see where uppercase changes more than the case.",
+        // The page body is rendered by <UpperCaseGuide />; this block stays accurate for any other consumer.
         content: {
-            intro: "The Upper Case Converter transforms all text into capital letters. Use this tool to make headlines stand out, create acronyms, or emphasize important warnings.",
+            intro: "The uppercase converter turns every letter into a capital: hello world becomes HELLO WORLD. Digits, punctuation, emoji and line breaks stay as they were, and a few letters change more than the case, such as the German ß, which becomes SS.",
             features: [
-                "Capitalizes every letter.",
-                "Great for headlines and emphasis.",
-                "Preserves numbers and punctuation.",
+                "Capitalizes every letter and keeps accents, as in CAFÉ.",
+                "Leaves digits, punctuation, emoji and line breaks as they are.",
+                "Follows the Unicode mapping, so ß becomes SS; Turkish and Greek need a fix by hand.",
             ],
-            exampleInput: "Hello World",
-            exampleOutput: "HELLO WORLD",
+            exampleInput: "Straße café",
+            exampleOutput: "STRASSE CAFÉ",
         },
-        faqs: [
-            {
-                question: "What is an upper case converter?",
-                answer: "It converts all letters in your text to uppercase, useful for short labels, emphasis, and warnings."
-            },
-            {
-                question: "When should I avoid using all caps?",
-                answer: "Avoid all caps for long paragraphs because it reduces readability and can feel visually aggressive."
-            },
-            {
-                question: "Does uppercase conversion keep punctuation?",
-                answer: "Yes. Symbols and punctuation remain unchanged while letters are capitalized."
-            },
-            {
-                question: "Can I use this for acronyms?",
-                answer: "Yes. Uppercase conversion is useful when formatting acronyms and short technical labels."
-            }
-        ],
+        faqs: UPPER_FAQS,
     },
     "camel-case-converter": {
         slug: "camel-case-converter",

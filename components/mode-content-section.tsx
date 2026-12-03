@@ -69,11 +69,11 @@ const MODE_CONTENT: Record<ConversionType, ModeContent> = {
         ],
     },
     upper: {
-        whenToUse: "Use upper case for strong emphasis, labels, warnings, and content that must be visually prominent.",
+        whenToUse: "Use uppercase for short text that has to stand out: headings, buttons, labels and warnings, and for constants in code.",
         useCases: [
             "CTA labels and short hero taglines.",
             "Warning notices and compliance indicators.",
-            "Formatting acronyms and code identifiers in docs.",
+            "Constants in code, made from snake_case: MAX_RETRY_COUNT.",
         ],
         commonMistakes: [
             "Using all caps for long paragraphs, which harms readability.",
