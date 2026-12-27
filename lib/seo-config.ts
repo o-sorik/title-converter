@@ -27,8 +27,8 @@ export interface SeoPageConfig {
 export const HOME_PAGE_CONFIG: SeoPageConfig = {
     slug: "",
     mode: "title",
-    title: "Title Case Converter Online - Free Text Capitalization Tool",
-    description: "Convert text to Title Case online. Capitalizes major words and lowercases minor words following AP, APA, MLA, and Chicago rules.",
+    title: "Title Case Converter: Capitalize Titles in AP, APA & MLA",
+    description: "Paste a title and get correct title case in AP, APA, Chicago or MLA style, with the rule behind every change. Free, no signup.",
     h1: "Title Case Converter Online",
     content: {
         intro: "Use this free title capitalization tool to convert headlines and titles in seconds. It applies standard title case rules used across AP, APA, MLA, and Chicago style workflows, with practical handling for small words, punctuation, and common edge cases.",

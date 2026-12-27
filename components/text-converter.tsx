@@ -483,9 +483,9 @@ export function TextConverter({
                 <Link
                     href="/batch-checker"
                     className="inline-flex items-center gap-1.5 text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
-                    aria-label="Open the batch headline checker for multiple headlines"
+                    aria-label="Open the bulk title case checker for multiple headlines"
                 >
-                    <span>Batch Headline Checker</span>
+                    <span>Bulk Title Case Checker</span>
                     <IconExternalLink className="h-3 w-3" aria-hidden="true" />
                 </Link>
                 {isTitle && (

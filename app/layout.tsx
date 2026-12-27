@@ -3,6 +3,7 @@ import { Space_Grotesk } from "next/font/google"
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider"
 import { SITE_URL } from "@/lib/constants"
+import { HOME_PAGE_CONFIG } from "@/lib/seo-config"
 import { GA_MEASUREMENT_ID, buildConsentDefaultScript } from "@/lib/analytics"
 import { GoogleAnalytics } from "@/components/analytics/google-analytics"
 import { ConsentBanner } from "@/components/analytics/consent-banner"
@@ -18,10 +19,10 @@ const siteUrl = SITE_URL;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Title Case Converter Online - Free Text Capitalization Tool",
+    default: HOME_PAGE_CONFIG.title,
     template: "%s | Title Case Converter Online",
   },
-  description: "Free online tool to convert text to Title Case, Sentence Case, camelCase, and more. Instant conversion with smart rules.",
+  description: HOME_PAGE_CONFIG.description,
   authors: [{ name: "Antigravity" }],
   creator: "Antigravity",
   publisher: "Antigravity",
@@ -41,13 +42,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "Title Case Converter Online",
-    title: "Title Case Converter Online - Free Text Capitalization Tool",
-    description: "Convert text to Title Case, Sentence Case, camelCase, and more. Free, instant, and ad-free.",
+    title: HOME_PAGE_CONFIG.title,
+    description: HOME_PAGE_CONFIG.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Title Case Converter Online",
-    description: "Convert text to Title Case, Sentence Case, camelCase, and more. Free, instant, and ad-free.",
+    title: HOME_PAGE_CONFIG.title,
+    description: HOME_PAGE_CONFIG.description,
   },
   alternates: {
     canonical: siteUrl,

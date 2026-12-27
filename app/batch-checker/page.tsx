@@ -10,9 +10,9 @@ export const revalidate = 604800
 
 const pageUrl = `${SITE_URL}/batch-checker`
 
-const title = "Batch Headline Checker — Editorial QA Tool"
+const title = "Bulk Title Case Checker: Fix a List of Headlines"
 const description =
-    "Check multiple headlines against AP, APA, MLA, or Chicago rules. Paste one per line and spot capitalization errors instantly."
+    "Paste a list of headlines, one per line, and see which ones break AP, APA, Chicago or MLA rules, and why. Copy the corrected list."
 
 export const metadata: Metadata = {
     title: {
@@ -41,14 +41,14 @@ export default function BatchCheckerPage() {
     return (
         <div className="relative min-h-screen bg-zinc-50 dark:bg-zinc-950">
             <WebApplicationJsonLd
-                name="Batch Headline Checker"
+                name="Bulk Title Case Checker"
                 description={description}
                 url={pageUrl}
             />
             <BreadcrumbListJsonLd
                 items={[
                     { name: "Home", item: SITE_URL },
-                    { name: "Batch Headline Checker", item: pageUrl },
+                    { name: "Bulk Title Case Checker", item: pageUrl },
                 ]}
             />
 
@@ -63,7 +63,7 @@ export default function BatchCheckerPage() {
                 <div className="w-full max-w-5xl mx-auto space-y-8">
                     <div className="text-center space-y-3">
                         <h1 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
-                            Batch Headline Checker
+                            Bulk Title Case Checker
                         </h1>
                         <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
                             Check a list of headlines against one capitalization style. Paste one per line, see which need a fix and why, then copy the corrected list.
@@ -75,9 +75,9 @@ export default function BatchCheckerPage() {
                     {/* SEO content */}
                     <article className="mx-auto w-full max-w-2xl space-y-12 pt-12 text-lg leading-relaxed text-pretty text-zinc-600 dark:text-zinc-400 [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-4 [&_h2]:mb-4 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:tracking-tight [&_h2]:text-zinc-900 md:[&_h2]:text-3xl dark:[&_h2]:text-zinc-50 [&_strong]:font-semibold [&_strong]:text-zinc-900 dark:[&_strong]:text-zinc-100">
                         <section>
-                            <h2>What Is the Batch Headline Checker?</h2>
+                            <h2>What Is the Bulk Title Case Checker?</h2>
                             <p>
-                                The Batch Headline Checker is an editorial quality-assurance tool for writers, editors, and content teams who need to verify multiple headlines against a single capitalization standard in one pass. Instead of checking each title individually in the{" "}
+                                The Bulk Title Case Checker is an editorial quality-assurance tool for writers, editors, and content teams who need to verify multiple headlines against a single capitalization standard in one pass. Instead of checking each title individually in the{" "}
                                 <Link href="/">title case converter</Link>, you paste all your headlines at once, choose your standard (AP, APA, MLA, Chicago, or plain lower/upper), and get an instant report showing which headlines are already consistent and which need correction.
                             </p>
                         </section>
@@ -101,7 +101,7 @@ export default function BatchCheckerPage() {
                         </section>
 
                         <section>
-                            <h2>How to Use the Batch Headline Checker</h2>
+                            <h2>How to Use the Bulk Title Case Checker</h2>
                             <ol className="list-decimal space-y-3 pl-5 marker:text-zinc-400">
                                 <li>Pick the <strong>style guide</strong> you follow: Standard, AP, APA, Chicago, or MLA. To check a different case, switch Title Case to Sentence case, lower case, or UPPER CASE.</li>
                                 <li>Paste your headlines into the text area, <strong>one per line</strong>. Results update as you type.</li>

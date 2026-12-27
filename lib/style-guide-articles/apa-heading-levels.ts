@@ -157,7 +157,7 @@ export const APA_HEADING_LEVELS_ARTICLE: WritingTipsArticle = {
         },
         {
           type: "paragraph",
-          text: "To check a set of headings in one pass, paste them into the [batch headline checker](/batch-checker) with APA selected; it flags any line whose capitalization disagrees with the style. The full rule set lives in the [capitalization rules guide](/capitalization-rules-guide?mode=title&style=apa).",
+          text: "To check a set of headings in one pass, paste them into the [bulk title case checker](/batch-checker) with APA selected; it flags any line whose capitalization disagrees with the style. The full rule set lives in the [capitalization rules guide](/capitalization-rules-guide?mode=title&style=apa).",
         },
       ],
     },
