@@ -543,7 +543,7 @@ export default async function CapitalizationRulesGuidePage({ searchParams }: Rul
                     <H3>Checking a batch of headlines against one style</H3>
                     <P>
                         Paste a list of headlines into the{" "}
-                        <InlineLink href="/batch-checker">Batch Headline Checker</InlineLink>, pick a style guide, and each line
+                        <InlineLink href="/batch-checker">Bulk Title Case Checker</InlineLink>, pick a style guide, and each line
                         comes back with its fix.
                     </P>
                     <div>

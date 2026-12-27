@@ -35,7 +35,7 @@ export function GET() {
 ## Core Pages
 
 - [Title Case Converter](${SITE_URL}/): main conversion tool
-- [Batch Headline Checker](${SITE_URL}/batch-checker): check multiple headlines at once
+- [Bulk Title Case Checker](${SITE_URL}/batch-checker): check multiple headlines at once
 - [Capitalization Rules Guide](${SITE_URL}/capitalization-rules-guide): full rules reference for AP, APA, MLA, Chicago
 
 ## Converters

@@ -151,7 +151,7 @@ export const CHICAGO_TITLE_CASE_ARTICLE: WritingTipsArticle = {
         },
         {
           type: "paragraph",
-          text: "If a publisher names Chicago but your source material was styled under an older edition, the preposition threshold is the thing to re-check. Paste a list of titles into the [batch headline checker](/batch-checker) with Chicago selected and it flags every line that disagrees.",
+          text: "If a publisher names Chicago but your source material was styled under an older edition, the preposition threshold is the thing to re-check. Paste a list of titles into the [bulk title case checker](/batch-checker) with Chicago selected and it flags every line that disagrees.",
         },
       ],
     },

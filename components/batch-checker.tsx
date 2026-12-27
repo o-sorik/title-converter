@@ -338,7 +338,7 @@ export function BatchChecker({
     return (
         <section
             className="mx-auto grid w-full max-w-3xl grid-cols-[minmax(0,1fr)] gap-4"
-            aria-label="Batch headline checker"
+            aria-label="Bulk title case checker"
             data-testid="batch-checker"
         >
             <StylePicker

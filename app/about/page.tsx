@@ -62,7 +62,7 @@ export default function AboutPage() {
           <ul className="list-disc space-y-2 pl-6 text-base leading-7 text-slate-600 dark:text-zinc-300">
             <li>Instant text conversion across 10+ case formats</li>
             <li>Style-aware title case with AP, APA, MLA, and Chicago rules</li>
-            <li>A <Link href="/batch-checker" className="text-blue-700 dark:text-blue-400 hover:underline underline-offset-4">batch headline checker</Link> for editorial QA</li>
+            <li>A <Link href="/batch-checker" className="text-blue-700 dark:text-blue-400 hover:underline underline-offset-4">bulk title case checker</Link> for editorial QA</li>
             <li>In-depth <Link href="/blog" className="text-blue-700 dark:text-blue-400 hover:underline underline-offset-4">capitalization guides</Link> with per-word rule breakdowns</li>
             <li>No signup, no ads, no tracking</li>
           </ul>
