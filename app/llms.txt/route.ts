@@ -1,5 +1,6 @@
 import { CONVERTER_SLUGS } from "@/lib/seo-config"
 import { SITE_URL } from "@/lib/constants"
+import { GUIDE_PAGES, guidePath } from "@/lib/guide-pages"
 import { blogArticles, blogCategories } from "@/components/blog/data"
 
 export const revalidate = 86400
@@ -7,6 +8,10 @@ export const revalidate = 86400
 export function GET() {
     const converterLinks = CONVERTER_SLUGS.map(
         (slug) => `- [${slug.replaceAll("-", " ")}](${SITE_URL}/${slug})`,
+    ).join("\n")
+
+    const guideLinks = GUIDE_PAGES.map(
+        (guide) => `- [${guide.h1}](${SITE_URL}${guidePath(guide.slug)}): ${guide.description}`,
     ).join("\n")
 
     // Every article, grouped by category. The file previously listed only the
@@ -41,6 +46,10 @@ export function GET() {
 ## Converters
 
 ${converterLinks}
+
+## Guides
+
+${guideLinks}
 
 ## Blog
 

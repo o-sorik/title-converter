@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import { CONVERTER_SLUGS } from '@/lib/seo-config'
 import { blogArticles, blogCategories } from '@/components/blog/data'
 import { SITE_URL } from '@/lib/constants'
+import { GUIDE_PAGES, guidePath } from '@/lib/guide-pages'
 
 export const revalidate = 86400
 
@@ -88,5 +89,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.7,
     }))
 
-    return [...routes, ...converterRoutes, ...blogCategoryRoutes, ...blogArticleRoutes]
+    const guideRoutes: MetadataRoute.Sitemap = GUIDE_PAGES.map((guide) => ({
+        url: `${baseUrl}${guidePath(guide.slug)}`,
+        lastModified: new Date(guide.updatedAt),
+        changeFrequency: 'monthly',
+        priority: 0.7,
+    }))
+
+    return [...routes, ...converterRoutes, ...guideRoutes, ...blogCategoryRoutes, ...blogArticleRoutes]
 }

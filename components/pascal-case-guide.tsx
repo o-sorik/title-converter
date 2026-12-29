@@ -148,7 +148,9 @@ export function PascalCaseGuide() {
                     Python&apos;s style guide takes the opposite side from Rust: &ldquo;HTTPServerError is better than
                     HttpServerError&rdquo; (<SourceLink href={PASCAL_SOURCES.pep8}>PEP 8</SourceLink>). Here{" "}
                     <Pair example={PASCAL_EXAMPLES.pep8Error} />, so for a Python class put the capitals of the acronym
-                    back by hand.
+                    back by hand. The other rules for{" "}
+                    <InlineLink href="/guides/python-naming-conventions">Python class names</InlineLink> are in the PEP 8
+                    guide.
                 </P>
             </section>
 
@@ -283,7 +285,9 @@ export function PascalCaseGuide() {
                     <Code>{PASCAL_NEIGHBOURS.snake.output}</Code>. kebab-case uses hyphens, for names a browser or a shell
                     reads: the <InlineLink href="/kebab-case-converter">kebab-case Converter</InlineLink> gives{" "}
                     <Code>{PASCAL_NEIGHBOURS.kebab.output}</Code>. Use PascalCase when the name is a type, a class or a
-                    component.
+                    component. The guide to{" "}
+                    <InlineLink href="/guides/naming-conventions-and-case-styles">case styles in code</InlineLink> shows
+                    what each language uses for its other names.
                 </P>
             </section>
 

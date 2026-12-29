@@ -1,9 +1,11 @@
 import { describe, expect, test } from "vitest"
+import { GET as getLlmsTxt } from "./llms.txt/route"
 import sitemap from "./sitemap"
 import { CONVERTER_SLUGS } from "@/lib/seo-config"
 import { blogArticles, blogCategories } from "@/components/blog/data"
 import { getBlogArticleMetadataBySlug } from "@/lib/blog-view-model"
 import { IS_X_ARTICLES } from "@/lib/is-x-article-data"
+import { GUIDE_PAGES } from "@/lib/guide-pages"
 import { SITE_URL } from "@/lib/constants"
 
 describe("post-change route validation", () => {
@@ -31,6 +33,17 @@ describe("post-change route validation", () => {
 
     for (const article of blogArticles) {
       expect(urls.has(`${SITE_URL}/blog/${article.slug}`)).toBe(true)
+    }
+  })
+
+  test("sitemap and llms.txt contain every guide", async () => {
+    const urls = new Set(sitemap().map((entry) => entry.url))
+    const llms = await getLlmsTxt().text()
+    expect(GUIDE_PAGES.length).toBeGreaterThan(0)
+    for (const guide of GUIDE_PAGES) {
+      const url = `${SITE_URL}/guides/${guide.slug}`
+      expect(urls.has(url), url).toBe(true)
+      expect(llms).toContain(`(${url})`)
     }
   })
 

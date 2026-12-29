@@ -1,4 +1,4 @@
-
+import { SITE_URL } from "@/lib/constants"
 
 interface WebApplicationProps {
     name: string
@@ -37,6 +37,14 @@ interface BlogPostingProps {
     authorBio?: string
     dateModified: string
     section?: string
+}
+
+interface ArticleProps {
+    headline: string
+    description: string
+    url: string
+    image: string
+    dateModified: string
 }
 
 interface BreadcrumbItem {
@@ -188,6 +196,40 @@ export function BlogPostingJsonLd({
         "dateModified": dateModified,
         "datePublished": dateModified,
         "articleSection": section ?? "Writing Guides",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": url,
+        },
+    }
+
+    return (
+        <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+    )
+}
+
+// Article schema for the reference guides under /guides
+export function ArticleJsonLd({ headline, description, url, image, dateModified }: ArticleProps) {
+    const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": headline,
+        "description": description,
+        "url": url,
+        "image": [image],
+        "author": {
+            "@type": "Organization",
+            "name": "TitleCase",
+            "url": SITE_URL,
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "TitleCase",
+        },
+        "dateModified": dateModified,
+        "datePublished": dateModified,
         "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": url,
