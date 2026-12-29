@@ -283,7 +283,9 @@ export function CamelCaseGuide() {
                     <Code>{CAMEL_NEIGHBOURS.snake.output}</Code>. kebab-case uses hyphens, for names a browser or a shell
                     reads: the <InlineLink href="/kebab-case-converter">kebab-case Converter</InlineLink> gives{" "}
                     <Code>{CAMEL_NEIGHBOURS.kebab.output}</Code>. Choose camelCase when the name lives inside JavaScript,
-                    Java, Kotlin, Swift or Dart code.
+                    Java, Kotlin, Swift or Dart code. If both styles are open to you, compare{" "}
+                    <InlineLink href="/guides/naming-conventions-and-case-styles">camelCase vs snake_case</InlineLink>{" "}
+                    before you pick one.
                 </P>
             </section>
 

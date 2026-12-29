@@ -263,7 +263,9 @@ export function KebabCaseGuide() {
                     <InlineLink href="/slug-generator">URL Slug Generator</InlineLink> keeps{" "}
                     <Code>{KEBAB_NEIGHBOURS.slugBrand.input}</Code> whole and turns <Code>{KEBAB_NEIGHBOURS.slugAccent.input}</Code>{" "}
                     into <Code>{KEBAB_NEIGHBOURS.slugAccent.output}</Code>. Choose kebab-case when a browser, a shell or a file
-                    system reads the name.
+                    system reads the name. For names inside a program, see the{" "}
+                    <InlineLink href="/guides/naming-conventions-and-case-styles">naming conventions in code</InlineLink>{" "}
+                    that each language follows.
                 </P>
             </section>
 

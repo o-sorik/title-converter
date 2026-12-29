@@ -147,7 +147,8 @@ export const SNAKE_FAQS: SnakeFaq[] = [
   {
     question: "snake_case or camelCase: which should I use?",
     answer:
-      "Use the one the language already uses. Python and Rust name functions and variables in snake_case, Go uses \"MixedCaps or mixedCaps rather than underscores,\" and Google's JSON style guide asks for camelCase property names. In code that already mixes them, follow the existing style: PEP 8 allows mixedCase where it is \"already the prevailing style.\"",
+      "Use the one the language already uses. Python and Rust name functions and variables in snake_case, Go uses \"MixedCaps or mixedCaps rather than underscores,\" and Google's JSON style guide asks for camelCase property names. In code that already mixes them, follow the existing style: PEP 8 allows mixedCase where it is \"already the prevailing style.\" Our guide lists which case style each language uses.",
+    link: { anchor: "which case style each language uses", href: "/guides/naming-conventions-and-case-styles" },
   },
   {
     question: "How do I turn snake_case back into words?",

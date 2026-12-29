@@ -96,13 +96,12 @@ describe("snake_case converter copy", () => {
     expect(SNAKE_FAQS).toHaveLength(5)
   })
 
-  test("exactly one FAQ links out, to the converter, with an anchor from the pool", () => {
+  test("one FAQ links to the converter with an anchor from the pool, one to the naming guide", () => {
     const linked = SNAKE_FAQS.filter((faq) => faq.link)
-    expect(linked).toHaveLength(1)
-    const { answer, link } = linked[0]
-    expect(link!.href).toBe("/")
-    expect(CONVERTER_ANCHORS as readonly string[]).toContain(link!.anchor)
-    expect(answer.split(link!.anchor)).toHaveLength(2)
+    expect(linked.map((faq) => faq.link!.href).sort()).toEqual(["/", "/guides/naming-conventions-and-case-styles"])
+    const toConverter = linked.find((faq) => faq.link!.href === "/")!
+    expect(CONVERTER_ANCHORS as readonly string[]).toContain(toConverter.link!.anchor)
+    for (const { answer, link } of linked) expect(answer.split(link!.anchor)).toHaveLength(2)
   })
 
   test("title and H1 follow the registry, with an en dash", () => {

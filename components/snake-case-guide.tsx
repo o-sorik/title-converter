@@ -191,6 +191,8 @@ export function SnakeCaseGuide() {
                     names are short and lowercase, and &ldquo;Underscores can be used in the module name if it improves
                     readability&rdquo;, so <Pair example={SNAKE_EXAMPLES.pythonModule} />; in package names &ldquo;the use of
                     underscores is discouraged&rdquo; (<SourceLink href={SNAKE_SOURCES.pep8Modules}>PEP 8</SourceLink>).
+                    Classes, constants and leading underscores have their own{" "}
+                    <InlineLink href="/guides/python-naming-conventions">PEP 8 naming rules</InlineLink>.
                 </P>
 
                 <H3>Rust, Ruby and Elixir</H3>
